@@ -18,7 +18,7 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
-    "@hono/node-server": "^2.0.9",
+    "@hono/node-server": "^2.1.6",
     "@vynema/shared": "workspace:*",
     "hono": "^4.13.16"
   }
